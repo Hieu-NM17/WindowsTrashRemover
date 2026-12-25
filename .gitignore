@@ -1,0 +1,10 @@
+# Backup files
+*backup*
+*.bak
+*.orig
+
+# OS / Editor artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
